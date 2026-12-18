@@ -1,0 +1,15 @@
+# Tested together on Python 3.12, CPU only.
+# Speech synthesis
+pocket-tts==4.0.1
+# pocket-tts 4.0.1 crashes with tokenizers 1.x ("no attribute get_vocab_size")
+tokenizers<1
+torch>=2.5,<3
+# Audio I/O (writes MP3 directly, no ffmpeg needed), tags
+soundfile>=0.13
+numpy
+scipy
+mutagen
+# Transcribes rendered turns to catch garbled or skipped speech
+faster-whisper==1.2.1
+# Reading PDF sources
+pypdf
