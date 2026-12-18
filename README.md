@@ -1,4 +1,4 @@
-# tech-podcast
+# make-me-a-podcast-skill
 
 An agent skill that turns technical material into a two-voice podcast episode.
 Give it a blog post, a research paper, a pull request, a specification or just
@@ -26,7 +26,7 @@ The skill follows the [Agent Skills](https://agentskills.io) layout: a
 where your agent looks for skills. For Claude Code:
 
 ```bash
-git clone https://github.com/0xB10C/make-me-a-podcast-skill ~/.claude/skills/tech-podcast
+git clone https://github.com/0xB10C/make-me-a-podcast-skill ~/.claude/skills/make-me-a-podcast-skill
 ```
 
 Then ask for an episode:
@@ -45,7 +45,7 @@ follow `SKILL.md` the same way.
 - About 2.5 GB of disk for the packages and models.
 
 On first use the skill checks what is installed and sets up the rest in an
-isolated environment under `~/.cache/tech-podcast`. Nothing is installed
+isolated environment under `~/.cache/make-me-a-podcast-skill`. Nothing is installed
 system-wide, and `ffmpeg` is not needed. Models are downloaded once from
 Hugging Face; after that it works offline.
 
@@ -73,7 +73,7 @@ The scripts work without an agent, if you write the script file yourself:
 
 ```bash
 bash scripts/setup.sh install
-PY=~/.cache/tech-podcast/venv/bin/python
+PY=~/.cache/make-me-a-podcast-skill/venv/bin/python
 
 # lint the script and estimate its length
 $PY scripts/render.py references/example-script.txt --check

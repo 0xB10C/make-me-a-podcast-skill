@@ -1,9 +1,9 @@
 ---
-name: tech-podcast
+name: make-me-a-podcast-skill
 description: Turn a technical source into a two-voice podcast episode as an MP3 - a blog post, research paper or PDF, pull request, specification, RFC, or a bare concept. Researches the topic, writes a host-and-expert conversation made for listening, and renders it locally on CPU with open text-to-speech (no cloud, no API keys). Use when the user asks for a podcast, audio episode, audio explainer, or "something to listen to" about technical material, optionally with a length in minutes.
 ---
 
-# Tech podcast
+# Make me a podcast
 
 Produce an MP3 in which a host and an expert talk through a technical topic.
 The single measure of success is that a technical listener, who cannot see or
@@ -37,7 +37,7 @@ bash SKILL/scripts/setup.sh check
 - `STATUS: READY` prints a `PYTHON:` path. Use that interpreter for every
   script in this skill. Call it `PY` below.
 - `STATUS: NOT INSTALLED`: run `bash SKILL/scripts/setup.sh install`. It
-  creates an isolated environment in `~/.cache/tech-podcast`, installs pinned
+  creates an isolated environment in `~/.cache/make-me-a-podcast-skill`, installs pinned
   packages and downloads the speech models (about 2.5 GB in total, a few
   minutes, once). Nothing is installed system-wide, so no need to ask first;
   tell the user it is happening. Start the research step while it runs if you

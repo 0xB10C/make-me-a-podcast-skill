@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Checks and installs everything the tech-podcast skill needs, in an isolated
+# Checks and installs everything make-me-a-podcast-skill needs, in an isolated
 # environment. Nothing is installed system-wide.
 #
 #   setup.sh check     report what is present and what is missing (changes nothing)
@@ -10,7 +10,7 @@
 set -uo pipefail
 
 SKILL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-PODCAST_HOME="${TECH_PODCAST_HOME:-$HOME/.cache/tech-podcast}"
+PODCAST_HOME="${MAKE_ME_A_PODCAST_HOME:-$HOME/.cache/make-me-a-podcast-skill}"
 VENV="$PODCAST_HOME/venv"
 PY="$VENV/bin/python"
 STAMP="$PODCAST_HOME/installed.stamp"
